@@ -1,6 +1,9 @@
 # 公開済み作品の分析索引
 
 - [機構別の検証プリミティブ](primitives.md)
+- [意味語彙と作品要件の階層](principles/semantic-roles.md)
+- [ラベルで作図案を比較する手順](principles/label-workflow.md)
+- [各層の試行・判断ループ](principles/layer-loops.md)
 - [既存作だけを使う検証演習](verification-replays.md)
 
 最上流は骨子、上流は仕掛けの入出力、下流は合法再生・局所列挙・有限証明の範囲。作者の説明と分析上の解釈は区別する。作品・改訂図・比較ノートは重なる。

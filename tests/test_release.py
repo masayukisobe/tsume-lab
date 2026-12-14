@@ -17,6 +17,9 @@ PUBLIC |= {
     'notes/verification-replays.md',
     'notes/README.md',
     'notes/primitives.md',
+    'notes/principles/label-workflow.md',
+    'notes/principles/layer-loops.md',
+    'notes/principles/semantic-roles.md',
     'notes/works/ambergris.md',
     'notes/works/amphisbaina.md',
     'notes/works/asuka.md',
@@ -129,7 +132,7 @@ def main():
         subprocess.run(["git","-C",str(d),"add","--all"],check=True)
         files=set(subprocess.check_output(["git","-C",str(d),"ls-files"],text=True).splitlines())
         assert files == PUBLIC, files
-        print("Release: exact 52-file allowlist; ten private-pattern controls excluded")
+        print("Release: exact 55-file allowlist; ten private-pattern controls excluded")
 
 if __name__ == "__main__":
     main()
