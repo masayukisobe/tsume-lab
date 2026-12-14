@@ -13,6 +13,51 @@ PUBLIC = {".gitignore", "LICENSE", "README.md", "check.py",
           "skills/explore-tsume-composition/SKILL.md",
           "skills/explore-tsume-composition/references/ordinary-tsume-rules.md", ".gitmodules", "usi_mate.py"}
 
+PUBLIC |= {
+    'notes/verification-replays.md',
+    'notes/README.md',
+    'notes/primitives.md',
+    'notes/works/ambergris.md',
+    'notes/works/amphisbaina.md',
+    'notes/works/asuka.md',
+    'notes/works/atlantis.md',
+    'notes/works/binbogris.md',
+    'notes/works/coughing.md',
+    'notes/works/douemon.md',
+    'notes/works/drop-gate.md',
+    'notes/works/finale.md',
+    'notes/works/ginga-babel.md',
+    'notes/works/heaven-earth.md',
+    'notes/works/hemiola.md',
+    'notes/works/inoue-revision.md',
+    'notes/works/ionization.md',
+    'notes/works/kasumi.md',
+    'notes/works/keihei-yoshida-525.md',
+    'notes/works/kins191.md',
+    'notes/works/kins54.md',
+    'notes/works/kinshoukei-47.md',
+    'notes/works/kotobuki.md',
+    'notes/works/kyo-no-yume.md',
+    'notes/works/microcosmos.md',
+    'notes/works/moving-interpose.md',
+    'notes/works/musou05-convergence.md',
+    'notes/works/new-world.md',
+    'notes/works/old-clock-ii.md',
+    'notes/works/omotesando.md',
+    'notes/works/polka.md',
+    'notes/works/sera-02.md',
+    'notes/works/setsugekka.md',
+    'notes/works/shin-ogizume.md',
+    'notes/works/shin-toukagen.md',
+    'notes/works/silver-shield.md',
+    'notes/works/tajima-recursive-pawns.md',
+    'notes/works/tajima743.md',
+    'notes/works/tengetsumai.md',
+    'notes/works/toukagen-revision.md',
+    'notes/works/yayoi.md',
+    'notes/works/yoshida-relay-385.md',
+}
+
 def sample():
     steps = ["1a1b", "2a2b", "1b1c", "2b2c"]
     states = [
@@ -79,12 +124,12 @@ def main():
         for member in PUBLIC:
             p=d/member;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes((ROOT/member).read_bytes())
         for member in ["compositions/draft.md","notes/private.md","notes/sample.sfen","tests/proof.json",
-                       "out/result.log","header.kif","archive.zip",".env","analysis.md"]:
+                       "out/result.log","header.kif","archive.zip",".env","analysis.md","original-works/draft.md"]:
             p=d/member;p.parent.mkdir(parents=True,exist_ok=True);p.touch()
         subprocess.run(["git","-C",str(d),"add","--all"],check=True)
         files=set(subprocess.check_output(["git","-C",str(d),"ls-files"],text=True).splitlines())
         assert files == PUBLIC, files
-        print("Release: exact ten-file allowlist; ten private-pattern controls excluded")
+        print("Release: exact 52-file allowlist; ten private-pattern controls excluded")
 
 if __name__ == "__main__":
     main()

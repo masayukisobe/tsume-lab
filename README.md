@@ -1,6 +1,6 @@
 # Tsume analysis and evidence checker
 
-公開済み詰将棋の[分析メモ](notes/published-works.md)と、保存済み証拠の構造を調べるPython CLI。自作・未公開の作図、棋譜原本、個人用アーカイブ、エンジンは含まない。
+公開済み詰将棋の[作品別分析・技法・検証演習の索引](notes/README.md)（[初回7作品の概要](notes/published-works.md)）と、保存済み証拠の構造を調べるPython CLI。自作・未公開の作図、棋譜原本、個人用アーカイブ、エンジンは含まない。
 
 ```sh
 python3 -B check.py --help
