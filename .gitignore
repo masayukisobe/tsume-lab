@@ -1,0 +1,19 @@
+# Deny new paths by default; add to the manifest only after review.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/check.py
+!/notes/
+!/notes/published-works.md
+!/tests/
+!/tests/test_release.py
+!/skills/
+!/skills/explore-tsume-composition/
+!/skills/explore-tsume-composition/SKILL.md
+!/skills/explore-tsume-composition/references/
+!/skills/explore-tsume-composition/references/ordinary-tsume-rules.md
+!/.gitmodules
+!/usi_mate.py
+!/engine/
+!/engine/YaneuraOu
